@@ -9,7 +9,7 @@
 		"lint": "next lint"
 	},
 	"dependencies": {
-		"@fontsource/inter": "^6.0.0",
+		"@fontsource/inter": "^6.0.1",
 		"@fontsource/roboto": "^6.0.0",
 		"firebase": "^13.5.1",
 		"next": "16.5.3",
