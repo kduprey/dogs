@@ -10,7 +10,7 @@
 	},
 	"dependencies": {
 		"@fontsource/inter": "^6.0.1",
-		"@fontsource/roboto": "^6.0.0",
+		"@fontsource/roboto": "^6.0.1",
 		"firebase": "^13.5.1",
 		"next": "16.5.3",
 		"react": "19.3.1",
